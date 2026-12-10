@@ -54,6 +54,7 @@
 
 | Project                | Description                                                             | Tech Stack |
 |------------------------|-------------------------------------------------------------------------|------------|
+|  [UkaloTrail](https://ukalotrail.com) | A geospatial trekking platform designed to manage trekking routes, trail segments, points of interest, accommodations, and geographical information across Nepal. | Spring Boot, Spring Security, POSTGIS, Docker, Redis , Sendgrid, OAuth2 |
 |  [Paathshala](https://github.com/Anish5703/paathshala.git) | A web based learning management system with rest api design including secure jwt authentication , stripe payment integeration , role based access | Spring Boot, Spring AI, PostgreSQL, Docker |
 |  [Event Management System](https://github.com/Anish5703/Event-Management-System.git) | Event registration platform with mvc design indcluding role-based access and dynamic web pages | Spring Boot, Thymeleaf, PostgreSQL , Docker|
 
