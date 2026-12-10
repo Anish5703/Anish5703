@@ -9,8 +9,9 @@
 
 ###  About Me
 
--  I’m currently learning **Spring Security**, **Database Design**, and **Performance Optimization**.
+-  I’m currently learning **Spring AI**, **AI integration on ERP systems**, and **Performance Optimization**.
 -  Passionate about clean code, RESTful APIs, and backend architecture.
+-  Professional experience of more than 1 year in backend engineering.
 -  Ask me about **Spring Boot**, **REST APIs**, **PostgreSQL**, **OAuth2**, or anything backend.
 -  Reach me at **poudelanish11@gmail.com**
 -  Open to collaborative or freelance Java projects.
